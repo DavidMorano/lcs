@@ -19,6 +19,7 @@
 *.gch
 *.gcm
 *.dylib
+*.deb
 
 # other undesireables
 *.bin

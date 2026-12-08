@@ -1,6 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
+# METAFONT -- yes, some weirdo files that I actually had some of these
+*.mf	linguist-generated
+
 *.terms	linguist-language=C++
 *.ccm	linguist-language=C++
 *.mm	linguist-language=Roff
